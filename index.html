@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>
+        To Do
+    </title>
+    <style>
+        body{
+            color: black;
+            background-color: #D9CFC7;
+        }
+        li{
+            margin-right: 50px;
+            padding: 15px;
+        }
+        .todoButtons
+        {
+            margin: 0px 15px;
+        }
+        .done
+        {
+            text-decoration: line-through;
+        }
+        #thank
+        {
+            text-align: center;
+            border: 2px solid black;
+            margin-top: 200px;
+            width: 600px;
+            margin-left: 500px;
+            display: none;
+        }
+        input, button
+        {
+            outline: none;
+            border: none;
+            padding: 10px;
+            border-radius: 7px;
+        }
+        
+        .mode{
+            background-color: black;
+            color: white;   
+        }
+        #modeBtn
+        {
+            padding: 10px;
+            background-color: oldlace;
+        }
+    </style>
+</head>
+
+<body>
+    <input type="text" placeholder="Type your Task..." id="todoInput">
+    <button type="button" id="inputBtn"> Add Todo</button>
+    <!-- <button id="modeBtn" onclick="modeAdd()">Theme</button> -->
+    <button id="modeBtn" onclick="modeToggle()">Theme</button>
+    <!-- <button id="modeBtn" onclick="modeRemove()">RemoveTheme</button> -->
+    <ol id="todoList" style="width: 400px; display: flex;
+    flex-direction: column; 
+    justify-content: space-between;">
+
+    </ol>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>
